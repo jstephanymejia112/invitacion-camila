@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#650d19">
+  <meta name="description" content="Invitación al segundo cumpleaños de Camila.">
+
+  <title>Camila cumple 2 · Invitación navideña</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Nieve animada -->
+  <div class="snow-layer" aria-hidden="true" id="snow"></div>
+
+  <main>
+
+    <!-- PANTALLA DE BIENVENIDA -->
+    <section class="welcome" id="welcome" aria-label="Abrir invitación">
+
+      <!-- Cortinas -->
+      <div class="curtain curtain-left"></div>
+      <div class="curtain curtain-right"></div>
+
+      <!-- Fotografías a los lados del telón -->
+      <div class="curtain-photo curtain-photo-left" aria-hidden="true">
+        <img src="img/cami1.png" alt="">
+      </div>
+
+      <div class="curtain-photo curtain-photo-right" aria-hidden="true">
+        <img src="img/telon2.png" alt="">
+      </div>
+
+      <!-- Globos dorados flotantes -->
+      <div class="welcome-balloons" aria-hidden="true">
+        <span class="balloon balloon-one"></span>
+        <span class="balloon balloon-two"></span>
+        <span class="balloon balloon-three"></span>
+        <span class="balloon balloon-four"></span>
+        <span class="balloon balloon-five"></span>
+        <span class="balloon balloon-six"></span>
+        <span class="balloon balloon-seven"></span>
+        <span class="balloon balloon-eight"></span>
+      </div>
+
+      <!-- Luces decorativas -->
+      <div class="welcome-lights" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i>
+        <i></i><i></i><i></i><i></i>
+      </div>
+
+      <!-- Contenido central -->
+      <div class="welcome-content">
+
+        <p class="eyebrow">Tienes una invitación</p>
+
+        <div class="envelope" aria-hidden="true">
+          <div class="envelope-flap"></div>
+          <div class="envelope-card">🎀</div>
+          <div class="envelope-front"></div>
+          <span class="seal">C</span>
+        </div>
+
+        <h1>
+          <em>a una celebración ¡Muy especial!</em>
+        </h1>
+
+        <button class="open-button" id="openInvitation">
+          Abrir invitación <span aria-hidden="true">✦</span>
+        </button>
+
+        <p class="tap-hint">Toca para descubrirla</p>
+
+      </div>
+
+      <!-- Adornos -->
+      <div class="welcome-decor decor-left" aria-hidden="true">❄</div>
+      <div class="welcome-decor decor-right" aria-hidden="true">✧</div>
+
+    </section>
+
+
+    <!-- INVITACIÓN PRINCIPAL -->
+    <section class="invitation" id="invitation" aria-label="Invitación de cumpleaños">
+
+      <div class="card-glow"></div>
+
+      <article class="invite-card">
+
+        <div class="top-garland" aria-hidden="true">
+          <span>✦</span>
+          <span>●</span>
+          <span>✧</span>
+          <span>●</span>
+          <span>✦</span>
+          <span>●</span>
+          <span>✧</span>
+        </div>
+
+        <div class="corner corner-tl">❧</div>
+        <div class="corner corner-tr">❧</div>
+        <div class="corner corner-bl">❧</div>
+        <div class="corner corner-br">❧</div>
+
+        <div class="mini-label">
+          🎀 ¡ESTÁS INVITADO! 🎀
+        </div>
+
+        <!-- Minnie y presentación -->
+        <div class="hero-art">
+
+          <img
+            src="img/minnie.png"
+            alt="Minnie Mouse navideña"
+            class="minnie-image"
+          >
+
+          <div class="intro-line">
+
+            <p class="celebrate">
+              🌸 ¡NUESTRA PEQUEÑA PRINCESA
+            </p>
+
+            <h2 class="name">Camila</h2>
+
+            <p class="celebrate">
+              CUMPLE
+              <img
+                src="img/numero2.png"
+                alt="2"
+                class="numero-dos"
+              >
+              AÑITOS! 🌸
+            </p>
+
+          </div>
+
+        </div>
+
+        <p class="message">
+          Dos añitos llenos de sonrisas, travesuras, amor y momentos maravillosos.
+          Queremos celebrar esta fecha tan especial y nos encantaría compartirla contigo.
+        </p>
+
+        <div class="celebrate">
+          🎂 Acompáñanos a celebrar
+        </div>
+
+        <br>
+
+        <!-- Información del evento -->
+        <div class="details">
+
+          <div class="detail">
+            <span class="detail-icon">📅</span>
+            <span><b>Fecha:</b> 25 de diciembre</span>
+          </div>
+
+          <div class="detail">
+            <span class="detail-icon">⏰</span>
+            <span><b>Hora:</b> 2:00 pm</span>
+          </div>
+
+          <div class="detail">
+            <span class="detail-icon">📍</span>
+            <span><b>Lugar:</b> Suchitoto, casa del río 🤭</span>
+          </div>
+
+        </div>
+
+        <p class="closing">
+          ¡Ven a compartir una tarde llena de alegría, juegos y mucho amor!
+        </p>
+
+        <p class="final-line">
+          ¡Te esperamos para celebrar juntos!
+          <span>💕</span>
+        </p>
+
+        <div class="bottom-ornament">
+          ✧ ❄ ✧
+        </div>
+
+      </article>
+
+      <!-- Fotografía decorativa fuera de la tarjeta -->
+      <div class="invitation-side-photo" aria-hidden="true">
+        <img src="img/cami2.png" alt="">
+      </div>
+
+      <p class="footer-note">
+        Con cariño, la familia de Camila
+      </p>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
