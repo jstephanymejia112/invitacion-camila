@@ -955,6 +955,9 @@ button {
 
 
 
+
+
+
 /* =========================================
    ADAPTACIÓN PARA TABLET Y TELÉFONOS
 ========================================= */
@@ -963,13 +966,12 @@ button {
 
   /* =========================================
      BIENVENIDA
-     Fotografías grandes y texto compacto
   ========================================= */
 
   .welcome-content {
     position: relative;
     z-index: 5;
-    width: 54%;
+    width: 48%;
     max-width: 430px;
     padding: 12px 2px;
     margin: 0 auto;
@@ -981,23 +983,30 @@ button {
   }
 
   .welcome h1 {
-    font-size: clamp(1.05rem, 4.2vw, 1.8rem);
-    line-height: 1.05;
-    margin: 10px 0 7px;
+    font-size: clamp(.9rem, 3.5vw, 1.45rem);
+    line-height: 1.12;
+    margin: 10px 0 8px;
   }
 
+  /* "¡Muy especial!" siempre en la siguiente línea */
   .welcome h1 em {
-    font-size: 1.1em;
+    display: block;
+    font-size: 1.12em;
+    margin-top: 3px;
   }
 
   .welcome-sub {
     font-size: clamp(.62rem, 2vw, .8rem);
+    line-height: 1.3;
+    margin-top: 10px;
+    margin-bottom: 20px;
   }
 
+  /* Separación entre el texto y el sobre */
   .envelope {
-    width: clamp(75px, 20vw, 105px);
-    height: clamp(53px, 14vw, 75px);
-    margin: 10px auto;
+    width: clamp(78px, 21vw, 110px);
+    height: clamp(55px, 15vw, 78px);
+    margin: 20px auto 12px;
   }
 
   .envelope-card {
@@ -1021,37 +1030,53 @@ button {
 
   .tap-hint {
     font-size: .55rem;
+    margin-top: 8px;
   }
 
-  /* Fotografías laterales de bienvenida */
+  /* =========================================
+     FOTOGRAFÍAS LATERALES DE BIENVENIDA
+  ========================================= */
 
   .curtain-photo {
+    position: absolute;
     top: 50%;
     z-index: 4;
   }
 
   .curtain-photo-left {
     left: 0;
-    width: clamp(90px, 27vw, 175px);
+    width: clamp(100px, 28vw, 180px);
     transform: translateY(-50%);
   }
 
   .curtain-photo-right {
     right: 0;
-    width: clamp(90px, 27vw, 175px);
+    width: clamp(100px, 28vw, 180px);
     transform: translateY(-50%);
   }
 
   /* =========================================
+     DECORACIÓN DE BIENVENIDA
+  ========================================= */
+
+  .welcome-decor {
+    pointer-events: none;
+  }
+
+  .balloon {
+    max-width: 100%;
+  }
+
+  /* =========================================
      INVITACIÓN ABIERTA
-     Tarjeta arriba y fotografía debajo
+     Tarjeta arriba y foto debajo
   ========================================= */
 
   .invitation {
     position: relative;
     width: 100%;
     min-height: 100svh;
-    padding: 22px 8px 20px;
+    padding: 7px 8px 12px;
     display: none;
     flex-direction: column;
     align-items: center;
@@ -1068,8 +1093,10 @@ button {
     width: min(100%, 430px);
     align-self: center;
     margin: 0 auto;
-    padding: 27px 16px 20px;
+    padding: 20px 15px 14px;
   }
+
+  /* Foto de Camila debajo y cerca de la tarjeta */
 
   .invitation-side-photo {
     position: relative;
@@ -1080,7 +1107,7 @@ button {
     width: min(75vw, 270px);
     max-width: 270px;
     height: auto;
-    margin: 18px auto 0;
+    margin: 5px auto 0;
     pointer-events: none;
   }
 
@@ -1097,12 +1124,35 @@ button {
     width: 100%;
     text-align: center;
     font-size: 1.1rem;
-    margin: 12px auto 0;
+    margin: 6px auto 0;
   }
 
   /* =========================================
-     AJUSTES DE CONTENIDO DE LA TARJETA
+     TEXTOS MÁS COMPACTOS EN LA INVITACIÓN
   ========================================= */
+
+  .invite-card h1,
+  .invite-card h2,
+  .invite-card h3 {
+    margin-top: 5px;
+    margin-bottom: 5px;
+  }
+
+  .invite-card p {
+    margin-top: 4px;
+    margin-bottom: 4px;
+    line-height: 1.2;
+  }
+
+  .mini-label {
+    line-height: 1.15;
+    margin-bottom: 4px;
+  }
+
+  .hero-art {
+    margin-top: 3px;
+    margin-bottom: 3px;
+  }
 
   .minnie-image {
     max-width: 100%;
@@ -1111,18 +1161,30 @@ button {
 
   .name {
     font-size: clamp(1.75rem, 7vw, 2.4rem);
+    line-height: 1.05;
+    margin-top: 5px;
+    margin-bottom: 6px;
   }
 
   .message {
     font-size: clamp(.62rem, 2.5vw, .85rem);
+    line-height: 1.2;
+    margin-top: 5px;
+    margin-bottom: 5px;
   }
 
   .detail {
     font-size: clamp(.59rem, 2.3vw, .8rem);
+    line-height: 1.2;
+    margin-top: 4px;
+    margin-bottom: 4px;
   }
 
   .closing {
     font-size: clamp(.65rem, 2.5vw, .85rem);
+    line-height: 1.2;
+    margin-top: 5px;
+    margin-bottom: 4px;
   }
 
 }
@@ -1134,30 +1196,46 @@ button {
 
 @media (max-width: 380px) {
 
-  /* Bienvenida */
+  /* =========================================
+     BIENVENIDA
+  ========================================= */
 
   .welcome-content {
-    width: 54%;
-    padding: 10px 1px;
+    width: 48%;
+    padding: 9px 1px;
   }
 
   .welcome h1 {
-    font-size: 1.05rem;
+    font-size: clamp(.82rem, 3.5vw, 1rem);
+    line-height: 1.12;
+  }
+
+  .welcome h1 em {
+    display: block;
+    margin-top: 3px;
   }
 
   .eyebrow {
     font-size: .43rem;
   }
 
+  .welcome-sub {
+    font-size: .59rem;
+    line-height: 1.25;
+    margin-bottom: 17px;
+  }
+
+  /* Fotografías un poco más grandes */
   .curtain-photo-left,
   .curtain-photo-right {
-    width: 27vw;
-    max-width: 105px;
+    width: 28vw;
+    max-width: 110px;
   }
 
   .envelope {
-    width: 70px;
-    height: 50px;
+    width: 72px;
+    height: 51px;
+    margin: 17px auto 10px;
   }
 
   .open-button {
@@ -1165,28 +1243,47 @@ button {
     font-size: .62rem;
   }
 
-  /* Invitación */
+  .tap-hint {
+    font-size: .5rem;
+  }
+
+  /* =========================================
+     INVITACIÓN ABIERTA
+  ========================================= */
 
   .invitation {
-    padding: 16px 7px 18px;
+    padding: 4px 7px 10px;
   }
 
   .invite-card {
     width: 100%;
-    padding: 24px 11px 18px;
+    padding: 17px 11px 12px;
   }
 
   .invitation-side-photo {
     width: 78vw;
     max-width: 250px;
-    margin-top: 15px;
+    margin: 4px auto 0;
   }
 
   .footer-note {
     font-size: 1rem;
+    margin-top: 5px;
   }
 
-  /* Textos y decoración */
+  /* =========================================
+     TEXTOS DE LA TARJETA
+  ========================================= */
+
+  .mini-label {
+    line-height: 1.1;
+    margin-bottom: 3px;
+  }
+
+  .hero-art {
+    margin-top: 2px;
+    margin-bottom: 2px;
+  }
 
   .minnie-image {
     width: 100%;
@@ -1194,18 +1291,32 @@ button {
 
   .name {
     font-size: 1.75rem;
+    line-height: 1.05;
+    margin-top: 4px;
+    margin-bottom: 5px;
   }
 
   .message {
     font-size: .62rem;
+    line-height: 1.15;
+    margin-top: 4px;
+    margin-bottom: 4px;
   }
 
   .detail {
     font-size: .59rem;
+    line-height: 1.15;
+    margin-top: 3px;
+    margin-bottom: 3px;
   }
 
   .closing {
     font-size: .65rem;
+    line-height: 1.15;
+    margin-top: 4px;
+    margin-bottom: 3px;
   }
 
 }
+
+
