@@ -28,7 +28,13 @@ body {
   min-height: 100vh;
   color: var(--ink);
   font-family: "DM Sans", sans-serif;
-  background-color: #650d19;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.15)),
+    url("img/golden.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
   overflow-x: hidden;
 }
 
@@ -76,7 +82,6 @@ button {
   place-items: center;
   overflow: hidden;
   isolation: isolate;
-
   background:
     linear-gradient(rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.15)),
     url("img/golden.jpg") center / cover no-repeat;
@@ -175,18 +180,21 @@ button {
   filter: drop-shadow(0 6px 12px rgba(0, 0, 0, .4));
 }
 
+/* CAMI1: fotografía izquierda, más grande */
 .curtain-photo-left {
   left: 1%;
   width: clamp(200px, 30vw, 420px);
   transform: translateY(-50%);
 }
 
+/* TELON2: fotografía derecha */
 .curtain-photo-right {
   right: 1.5%;
   width: clamp(170px, 25vw, 340px);
   transform: translateY(-50%);
 }
 
+/* Desaparecen al abrirse las cortinas */
 .welcome.opened .curtain-photo {
   opacity: 0;
 }
@@ -588,15 +596,10 @@ button {
 .invitation {
   display: none;
   min-height: 100svh;
-  width: 100%;
   padding: 38px 14px 25px;
   position: relative;
   align-items: center;
   flex-direction: column;
-
-  background:
-    linear-gradient(rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.15)),
-    url("img/golden.jpg") center / cover no-repeat;
 }
 
 .invitation.visible {
@@ -951,6 +954,14 @@ button {
 }
 
 
+
+
+
+
+
+
+
+
 /* =========================================
    ADAPTACIÓN PARA TABLET Y TELÉFONOS
 ========================================= */
@@ -981,6 +992,7 @@ button {
     margin: 10px 0 8px;
   }
 
+  /* ¡Muy especial! en una segunda línea */
   .welcome h1 em {
     display: block;
     font-size: 1.12em;
@@ -995,7 +1007,6 @@ button {
   }
 
   /* Separación entre el texto y el sobre */
-
   .envelope {
     width: clamp(78px, 21vw, 110px);
     height: clamp(55px, 15vw, 78px);
@@ -1026,7 +1037,6 @@ button {
     margin-top: 8px;
   }
 
-
   /* =========================================
      FOTOGRAFÍAS LATERALES DE BIENVENIDA
   ========================================= */
@@ -1049,14 +1059,21 @@ button {
     transform: translateY(-50%);
   }
 
+  /* =========================================
+     DECORACIÓN DE BIENVENIDA
+  ========================================= */
+
   .welcome-decor {
     pointer-events: none;
   }
 
+  .balloon {
+    max-width: 100%;
+  }
 
   /* =========================================
      INVITACIÓN ABIERTA
-     FONDO Y TARJETA DESDE ARRIBA
+     TARJETA DESDE ARRIBA
   ========================================= */
 
   .invitation {
@@ -1064,43 +1081,35 @@ button {
     width: 100%;
     min-height: 100svh;
     height: auto;
-    padding: 0 8px 12px;
+    padding: 0 8px 8px;
     margin: 0;
-
     display: none;
     flex-direction: column;
     align-items: center;
     justify-content: flex-start;
     gap: 0;
-
-    background:
-      linear-gradient(rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.15)),
-      url("img/golden.jpg") center top / cover no-repeat;
+    overflow: visible;
   }
 
   .invitation.visible {
     display: flex;
   }
 
-
-  /* =========================================
-     TARJETA
-  ========================================= */
+  /* Tarjeta sin espacio superior */
 
   .invite-card {
     position: relative;
     z-index: 1;
     width: min(100%, 430px);
-    flex: 0 0 auto;
     align-self: center;
+    flex: 0 0 auto;
     margin: 0 auto;
     padding: 18px 15px 12px;
   }
 
-
   /* =========================================
      FOTO CAMI2
-     GRANDE Y DEBAJO DE LA TARJETA
+     GRANDE Y PEGADA A LA TARJETA
   ========================================= */
 
   .invitation-side-photo {
@@ -1111,15 +1120,12 @@ button {
     bottom: auto;
     left: auto;
     transform: none;
-
     display: block;
     flex: 0 0 auto;
-
-    width: min(94vw, 390px);
-    max-width: 390px;
+    width: min(92vw, 360px);
+    max-width: 360px;
     height: auto;
-
-    margin: 0 auto;
+    margin: -2px auto 0;
     padding: 0;
     pointer-events: none;
   }
@@ -1133,10 +1139,7 @@ button {
     object-fit: contain;
   }
 
-
-  /* =========================================
-     TEXTO INFERIOR
-  ========================================= */
+  /* Texto inferior */
 
   .footer-note {
     position: relative;
@@ -1146,7 +1149,6 @@ button {
     font-size: 1.1rem;
     margin: 3px auto 0;
   }
-
 
   /* =========================================
      CONTENIDO DE LA TARJETA
@@ -1211,7 +1213,6 @@ button {
 
 }
 
-
 /* =========================================
    CELULARES PEQUEÑOS
    PANTALLAS DE HASTA 380px
@@ -1269,25 +1270,33 @@ button {
     font-size: .5rem;
   }
 
-
   /* =========================================
      INVITACIÓN ABIERTA
   ========================================= */
 
   .invitation {
-    padding: 0 5px 10px;
+    width: 100%;
+    min-height: 100svh;
+    height: auto;
+    padding: 0 5px 8px;
+    margin: 0;
     justify-content: flex-start;
+    align-items: center;
+    gap: 0;
   }
 
   .invite-card {
     width: 100%;
+    margin: 0 auto;
     padding: 15px 10px 10px;
   }
 
+  /* Foto más grande en celulares pequeños */
+
   .invitation-side-photo {
-    width: 96vw;
-    max-width: 370px;
-    margin: 0 auto;
+    width: 94vw;
+    max-width: 340px;
+    margin: -2px auto 0;
   }
 
   .footer-note {
@@ -1295,9 +1304,8 @@ button {
     margin-top: 3px;
   }
 
-
   /* =========================================
-     TEXTOS
+     TEXTOS DE LA TARJETA
   ========================================= */
 
   .mini-label {
@@ -1343,6 +1351,7 @@ button {
   }
 
 }
+
 
 
 
