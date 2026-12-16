@@ -958,6 +958,10 @@ button {
 
 
 
+
+
+
+
 /* =========================================
    ADAPTACIÓN PARA TABLET Y TELÉFONOS
 ========================================= */
@@ -988,7 +992,7 @@ button {
     margin: 10px 0 8px;
   }
 
-  /* "¡Muy especial!" siempre en la siguiente línea */
+  /* ¡Muy especial! en una segunda línea */
   .welcome h1 em {
     display: block;
     font-size: 1.12em;
@@ -1069,17 +1073,21 @@ button {
 
   /* =========================================
      INVITACIÓN ABIERTA
-     Tarjeta arriba y foto debajo
+     TARJETA DESDE ARRIBA
   ========================================= */
 
   .invitation {
     position: relative;
     width: 100%;
     min-height: 100svh;
-    padding: 7px 8px 12px;
+    height: auto;
+    padding: 0 8px 8px;
+    margin: 0;
     display: none;
     flex-direction: column;
     align-items: center;
+    justify-content: flex-start;
+    gap: 0;
     overflow: visible;
   }
 
@@ -1087,36 +1095,51 @@ button {
     display: flex;
   }
 
+  /* Tarjeta sin espacio superior */
+
   .invite-card {
     position: relative;
     z-index: 1;
     width: min(100%, 430px);
     align-self: center;
+    flex: 0 0 auto;
     margin: 0 auto;
-    padding: 20px 15px 14px;
+    padding: 18px 15px 12px;
   }
 
-  /* Foto de Camila debajo y cerca de la tarjeta */
+  /* =========================================
+     FOTO CAMI2
+     GRANDE Y PEGADA A LA TARJETA
+  ========================================= */
 
   .invitation-side-photo {
     position: relative;
     z-index: 2;
     top: auto;
     right: auto;
+    bottom: auto;
+    left: auto;
     transform: none;
-    width: min(75vw, 270px);
-    max-width: 270px;
+    display: block;
+    flex: 0 0 auto;
+    width: min(92vw, 360px);
+    max-width: 360px;
     height: auto;
-    margin: 5px auto 0;
+    margin: -2px auto 0;
+    padding: 0;
     pointer-events: none;
   }
 
   .invitation-side-photo img {
     display: block;
     width: 100%;
+    max-width: none;
     height: auto;
+    margin: 0;
     object-fit: contain;
   }
+
+  /* Texto inferior */
 
   .footer-note {
     position: relative;
@@ -1124,11 +1147,12 @@ button {
     width: 100%;
     text-align: center;
     font-size: 1.1rem;
-    margin: 6px auto 0;
+    margin: 3px auto 0;
   }
 
   /* =========================================
-     TEXTOS MÁS COMPACTOS EN LA INVITACIÓN
+     CONTENIDO DE LA TARJETA
+     ESPACIADO MÁS COMPACTO
   ========================================= */
 
   .invite-card h1,
@@ -1191,7 +1215,7 @@ button {
 
 /* =========================================
    CELULARES PEQUEÑOS
-   Pantallas de hasta 380px
+   PANTALLAS DE HASTA 380px
 ========================================= */
 
 @media (max-width: 380px) {
@@ -1225,7 +1249,6 @@ button {
     margin-bottom: 17px;
   }
 
-  /* Fotografías un poco más grandes */
   .curtain-photo-left,
   .curtain-photo-right {
     width: 28vw;
@@ -1252,23 +1275,33 @@ button {
   ========================================= */
 
   .invitation {
-    padding: 4px 7px 10px;
+    width: 100%;
+    min-height: 100svh;
+    height: auto;
+    padding: 0 5px 8px;
+    margin: 0;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 0;
   }
 
   .invite-card {
     width: 100%;
-    padding: 17px 11px 12px;
+    margin: 0 auto;
+    padding: 15px 10px 10px;
   }
 
+  /* Foto más grande en celulares pequeños */
+
   .invitation-side-photo {
-    width: 78vw;
-    max-width: 250px;
-    margin: 4px auto 0;
+    width: 94vw;
+    max-width: 340px;
+    margin: -2px auto 0;
   }
 
   .footer-note {
     font-size: 1rem;
-    margin-top: 5px;
+    margin-top: 3px;
   }
 
   /* =========================================
@@ -1318,5 +1351,6 @@ button {
   }
 
 }
+
 
 
