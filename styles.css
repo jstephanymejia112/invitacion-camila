@@ -961,157 +961,126 @@ button {
 
 @media (max-width: 700px) {
 
-  /* =====================================
+  /* =========================================
      BIENVENIDA
-     Composición centrada con fotografías
-     a los lados del contenido
-  ===================================== */
-
-  .welcome {
-    min-height: 100svh;
-    min-height: 100dvh;
-    overflow: hidden;
-  }
+     Fotografías grandes y texto compacto
+  ========================================= */
 
   .welcome-content {
     position: relative;
     z-index: 5;
-    width: 62%;
+    width: 54%;
     max-width: 430px;
-    padding: 18px 2px;
+    padding: 12px 2px;
     margin: 0 auto;
   }
 
   .eyebrow {
-    font-size: clamp(.52rem, 2vw, .68rem);
-    letter-spacing: .13em;
+    font-size: clamp(.45rem, 1.7vw, .62rem);
+    letter-spacing: .10em;
   }
 
   .welcome h1 {
-    font-size: clamp(1.25rem, 5vw, 2.1rem);
-    line-height: 1.08;
-    margin: 14px 0 10px;
+    font-size: clamp(1.05rem, 4.2vw, 1.8rem);
+    line-height: 1.05;
+    margin: 10px 0 7px;
   }
 
   .welcome h1 em {
-    font-size: 1.12em;
+    font-size: 1.1em;
   }
 
   .welcome-sub {
-    font-size: clamp(.68rem, 2.4vw, .85rem);
+    font-size: clamp(.62rem, 2vw, .8rem);
   }
 
-  /* Sobre */
   .envelope {
-    width: clamp(76px, 21vw, 112px);
-    height: clamp(54px, 15vw, 80px);
-    margin: clamp(10px, 3vw, 18px) auto;
+    width: clamp(75px, 20vw, 105px);
+    height: clamp(53px, 14vw, 75px);
+    margin: 10px auto;
   }
 
   .envelope-card {
-    font-size: 1.5rem;
+    font-size: 1.4rem;
   }
 
   .seal {
-    width: 25px;
-    height: 25px;
-    left: calc(50% - 12.5px);
+    width: 24px;
+    height: 24px;
+    left: calc(50% - 12px);
     top: 50%;
     transform: translateY(-50%);
-    font-size: .95rem;
+    font-size: .9rem;
   }
 
   .open-button {
-    margin-top: 14px;
-    padding: 11px 15px;
-    font-size: clamp(.68rem, 2.5vw, .85rem);
+    margin-top: 12px;
+    padding: 10px 12px;
+    font-size: clamp(.62rem, 2.1vw, .78rem);
   }
 
   .tap-hint {
-    font-size: .6rem;
+    font-size: .55rem;
   }
 
-  /* Fotografías laterales */
+  /* Fotografías laterales de bienvenida */
+
   .curtain-photo {
     top: 50%;
     z-index: 4;
-    max-width: 110px;
   }
 
   .curtain-photo-left {
     left: 0;
-    width: clamp(54px, 16vw, 110px);
+    width: clamp(90px, 27vw, 175px);
     transform: translateY(-50%);
   }
 
   .curtain-photo-right {
     right: 0;
-    width: clamp(54px, 16vw, 110px);
+    width: clamp(90px, 27vw, 175px);
     transform: translateY(-50%);
   }
 
-  .welcome.opened .curtain-photo-left {
-    transform: translate(-45px, -50%);
-  }
-
-  .welcome.opened .curtain-photo-right {
-    transform: translate(45px, -50%);
-  }
-
-  /* Adornos más discretos */
-  .welcome-decor {
-    font-size: 1.8rem;
-  }
-
-  .balloon {
-    transform-origin: center;
-  }
-
-
-  /* =====================================
+  /* =========================================
      INVITACIÓN ABIERTA
-     Tarjeta izquierda + foto derecha
-  ===================================== */
+     Tarjeta arriba y fotografía debajo
+  ========================================= */
 
   .invitation {
     position: relative;
     width: 100%;
     min-height: 100svh;
-    min-height: 100dvh;
-    padding: 22px 2% 20px;
+    padding: 22px 8px 20px;
     display: none;
     flex-direction: column;
-    align-items: flex-start;
-    overflow: hidden;
+    align-items: center;
+    overflow: visible;
   }
 
   .invitation.visible {
     display: flex;
   }
 
-  /* Tarjeta */
   .invite-card {
     position: relative;
     z-index: 1;
-    width: 75%;
-    max-width: 430px;
-    align-self: flex-start;
-    margin: 0;
-    padding: 27px 13px 20px;
+    width: min(100%, 430px);
+    align-self: center;
+    margin: 0 auto;
+    padding: 27px 16px 20px;
   }
 
-  /* Fotografía: fuera del flujo de la tarjeta.
-     Así nunca se coloca debajo de ella. */
   .invitation-side-photo {
-    position: absolute;
+    position: relative;
     z-index: 2;
-    top: 50%;
-    right: 1%;
-    width: 21%;
-    max-width: 125px;
+    top: auto;
+    right: auto;
+    transform: none;
+    width: min(75vw, 270px);
+    max-width: 270px;
     height: auto;
-    margin: 0;
-    transform: translateY(-50%);
+    margin: 18px auto 0;
     pointer-events: none;
   }
 
@@ -1122,171 +1091,102 @@ button {
     object-fit: contain;
   }
 
-  /* Texto inferior alineado con la tarjeta */
   .footer-note {
     position: relative;
     z-index: 3;
-    width: 75%;
-    align-self: flex-start;
+    width: 100%;
     text-align: center;
-    font-size: clamp(.85rem, 3.5vw, 1.1rem);
-    margin-top: 13px;
+    font-size: 1.1rem;
+    margin: 12px auto 0;
   }
 
-
-  /* =====================================
-     CONTENIDO INTERIOR DE LA TARJETA
-  ===================================== */
-
-  .mini-label {
-    padding: 6px 10px;
-    font-size: clamp(.52rem, 2vw, .65rem);
-  }
-
-  .hero-art {
-    margin: 4px auto;
-  }
+  /* =========================================
+     AJUSTES DE CONTENIDO DE LA TARJETA
+  ========================================= */
 
   .minnie-image {
-    width: min(100%, 155px);
+    max-width: 100%;
     height: auto;
-    aspect-ratio: 220 / 190;
-  }
-
-  .intro-line {
-    margin: 4px auto;
-  }
-
-  .celebrate {
-    font-size: clamp(.68rem, 2.7vw, .9rem);
   }
 
   .name {
-    font-size: clamp(1.8rem, 8vw, 2.7rem);
-    letter-spacing: .04em;
-  }
-
-  .numero-dos {
-    width: clamp(36px, 11vw, 52px);
-    height: auto;
+    font-size: clamp(1.75rem, 7vw, 2.4rem);
   }
 
   .message {
-    font-size: clamp(.61rem, 2.1vw, .75rem);
-    line-height: 1.5;
-    margin-bottom: 10px;
-  }
-
-  .age-wrap {
-    gap: 5px;
-    margin-bottom: 9px;
-  }
-
-  .age {
-    font-size: 3rem;
-  }
-
-  .age-caption {
-    font-size: .85rem;
-  }
-
-  .details {
-    width: 100%;
-    max-width: 310px;
-    padding: 9px 7px;
-    margin-bottom: 10px;
+    font-size: clamp(.62rem, 2.5vw, .85rem);
   }
 
   .detail {
-    gap: 5px;
-    padding: 5px 0;
-    font-size: clamp(.57rem, 1.9vw, .72rem);
-  }
-
-  .detail-icon {
-    width: 18px;
-    font-size: .85rem;
-    flex-shrink: 0;
+    font-size: clamp(.59rem, 2.3vw, .8rem);
   }
 
   .closing {
-    font-size: clamp(.65rem, 2.3vw, .78rem);
-    line-height: 1.4;
-    margin: 9px auto 5px;
-  }
-
-  .final-line {
-    font-size: clamp(.95rem, 3.8vw, 1.15rem);
-  }
-
-  .bottom-ornament {
-    font-size: .72rem;
+    font-size: clamp(.65rem, 2.5vw, .85rem);
   }
 
 }
 
-
 /* =========================================
-   TELÉFONOS PEQUEÑOS
+   CELULARES PEQUEÑOS
+   Pantallas de hasta 380px
 ========================================= */
 
 @media (max-width: 380px) {
 
   /* Bienvenida */
+
   .welcome-content {
-    width: 62%;
-    padding: 14px 1px;
+    width: 54%;
+    padding: 10px 1px;
   }
 
   .welcome h1 {
-    font-size: clamp(1.15rem, 5vw, 1.35rem);
+    font-size: 1.05rem;
   }
 
   .eyebrow {
-    font-size: .48rem;
-  }
-
-  .envelope {
-    width: 72px;
-    height: 52px;
-    margin: 10px auto;
-  }
-
-  .open-button {
-    padding: 10px 11px;
-    font-size: .65rem;
+    font-size: .43rem;
   }
 
   .curtain-photo-left,
   .curtain-photo-right {
-    width: 54px;
+    width: 27vw;
+    max-width: 105px;
+  }
+
+  .envelope {
+    width: 70px;
+    height: 50px;
+  }
+
+  .open-button {
+    padding: 9px 10px;
+    font-size: .62rem;
   }
 
   /* Invitación */
+
   .invitation {
-    padding: 16px 2% 18px;
+    padding: 16px 7px 18px;
   }
 
   .invite-card {
-    width: 75%;
-    padding: 24px 9px 18px;
+    width: 100%;
+    padding: 24px 11px 18px;
   }
 
   .invitation-side-photo {
-    width: 21%;
-    right: 1%;
+    width: 78vw;
+    max-width: 250px;
+    margin-top: 15px;
   }
 
   .footer-note {
-    width: 75%;
-    font-size: .85rem;
+    font-size: 1rem;
   }
 
-  /* Contenido */
-  .mini-label {
-    padding: 5px 7px;
-    font-size: .49rem;
-  }
+  /* Textos y decoración */
 
   .minnie-image {
     width: 100%;
@@ -1296,35 +1196,16 @@ button {
     font-size: 1.75rem;
   }
 
-  .numero-dos {
-    width: 34px;
-  }
-
   .message {
-    font-size: .59rem;
-    line-height: 1.45;
-  }
-
-  .celebrate {
-    font-size: .65rem;
-  }
-
-  .detail {
-    font-size: .55rem;
-    gap: 4px;
-  }
-
-  .detail-icon {
-    width: 16px;
-    font-size: .75rem;
-  }
-
-  .closing {
     font-size: .62rem;
   }
 
-  .final-line {
-    font-size: .95rem;
+  .detail {
+    font-size: .59rem;
+  }
+
+  .closing {
+    font-size: .65rem;
   }
 
 }
