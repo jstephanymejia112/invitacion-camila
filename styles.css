@@ -954,37 +954,177 @@ button {
 }
 
 
+
 /* =========================================
    ADAPTACIÓN PARA TABLET Y TELÉFONOS
 ========================================= */
 
 @media (max-width: 700px) {
 
-  /* CAMI1: izquierda, bastante grande */
+  /* -------------------------------------
+     BIENVENIDA: DISTRIBUCIÓN PROPORCIONAL
+  ------------------------------------- */
+
+  .welcome-content {
+    width: min(64%, 430px);
+    padding: 20px 4px;
+  }
+
+  .eyebrow {
+    font-size: clamp(.48rem, 1.8vw, .68rem);
+    letter-spacing: .14em;
+  }
+
+  .welcome h1 {
+    font-size: clamp(1.2rem, 5.2vw, 2.2rem);
+    line-height: 1.1;
+    margin: 15px 0 10px;
+  }
+
+  .welcome h1 em {
+    font-size: 1.12em;
+  }
+
+  .welcome-sub {
+    font-size: clamp(.7rem, 2.5vw, .9rem);
+  }
+
+  /* Sobre proporcional */
+  .envelope {
+    width: clamp(78px, 22vw, 115px);
+    height: clamp(56px, 16vw, 82px);
+    margin: clamp(10px, 3vw, 20px) auto;
+  }
+
+  .seal {
+    width: 26px;
+    height: 26px;
+    left: calc(50% - 13px);
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1rem;
+  }
+
+  .open-button {
+    margin-top: 15px;
+    padding: 11px 17px;
+    font-size: clamp(.7rem, 2.5vw, .9rem);
+  }
+
+  .tap-hint {
+    font-size: .62rem;
+  }
+
+  /* Fotografías laterales de bienvenida */
+  .curtain-photo {
+    top: 50%;
+    z-index: 4;
+  }
+
   .curtain-photo-left {
-    width: clamp(125px, 35vw, 210px);
     left: 0;
+    width: clamp(58px, 18vw, 125px);
+    transform: translateY(-50%);
   }
 
-  /* TELON2: derecha, tamaño independiente */
   .curtain-photo-right {
-    width: clamp(100px, 27vw, 165px);
     right: 0;
+    width: clamp(58px, 18vw, 125px);
+    transform: translateY(-50%);
   }
 
-  /* Fotografía de la invitación */
-  .invitation-side-photo {
-    position: relative;
-    top: auto;
-    right: auto;
-    transform: none;
-    width: min(62vw, 220px);
-    margin: 18px auto 0;
+  /* Mantener su posición al abrir las cortinas */
+  .welcome.opened .curtain-photo-left {
+    transform: translate(-45px, -50%);
   }
+
+  .welcome.opened .curtain-photo-right {
+    transform: translate(45px, -50%);
+  }
+
+  /* -------------------------------------
+     INVITACIÓN ABIERTA
+  ------------------------------------- */
 
   .invitation {
-    padding-top: 25px;
+    padding: 22px 8px;
+    align-items: flex-start;
   }
+
+  /* La tarjeta deja espacio para la fotografía */
+  .invite-card {
+    width: calc(100% - clamp(80px, 24vw, 130px));
+    align-self: flex-start;
+    padding: 30px 15px 22px;
+  }
+
+  /* Fotografía de Camila: siempre a la derecha */
+  .invitation-side-photo {
+    position: absolute;
+    top: 50%;
+    right: 5px;
+    transform: translateY(-50%);
+    width: clamp(72px, 22vw, 120px);
+    margin: 0;
+    pointer-events: none;
+  }
+
+  .invitation-side-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .footer-note {
+    width: calc(100% - clamp(80px, 24vw, 130px));
+    align-self: flex-start;
+    text-align: center;
+  }
+
+  /* Contenido interior proporcional */
+  .minnie-image {
+    width: min(100%, 190px);
+    height: auto;
+    aspect-ratio: 220 / 190;
+  }
+
+  .numero-dos {
+    width: clamp(40px, 13vw, 60px);
+    height: auto;
+  }
+
+  .name {
+    font-size: clamp(2rem, 9vw, 3rem);
+  }
+
+  .celebrate {
+    font-size: clamp(.72rem, 2.7vw, 1rem);
+  }
+
+  .message {
+    font-size: clamp(.66rem, 2.2vw, .78rem);
+    line-height: 1.55;
+  }
+
+  .details {
+    width: 100%;
+    padding: 10px 9px;
+  }
+
+  .detail {
+    font-size: clamp(.62rem, 2.1vw, .78rem);
+    gap: 6px;
+  }
+
+  .closing {
+    font-size: .76rem;
+  }
+
+  .final-line {
+    font-size: 1.05rem;
+  }
+
 }
 
 
@@ -994,65 +1134,75 @@ button {
 
 @media (max-width: 380px) {
 
-  .invitation {
-    padding: 18px 9px;
+  .welcome-content {
+    width: 64%;
+    padding: 15px 2px;
   }
 
-  .invite-card {
-    padding: 29px 17px 20px;
+  .welcome h1 {
+    font-size: clamp(1.12rem, 5.2vw, 1.4rem);
   }
 
-  .hero-art {
-    transform: scale(.9);
-    margin-top: 0;
-    margin-bottom: -8px;
+  .envelope {
+    width: 78px;
+    height: 56px;
   }
 
-  .minnie-image {
-    width: 190px;
-    height: 175px;
+  .open-button {
+    padding: 10px 12px;
+    font-size: .68rem;
   }
 
-  .message {
-    font-size: .74rem;
-  }
-
-  .detail {
-    font-size: .73rem;
-  }
-
-  .intro-line {
-    font-size: .92rem;
-  }
-
-  /* Se mantienen los tamaños individuales */
   .curtain-photo-left {
-    width: 125px;
+    width: 58px;
   }
 
   .curtain-photo-right {
-    width: 100px;
+    width: 58px;
+  }
+
+  .invitation {
+    padding: 18px 6px;
+  }
+
+  .invite-card {
+    width: calc(100% - 78px);
+    padding: 28px 10px 19px;
   }
 
   .invitation-side-photo {
-    width: min(62vw, 190px);
-  }
-}
-
-
-/* =========================================
-   ACCESIBILIDAD
-========================================= */
-
-@media (prefers-reduced-motion: reduce) {
-
-  *,
-  *::before,
-  *::after {
-    animation-duration: .01ms !important;
-    animation-iteration-count: 1 !important;
-    scroll-behavior: auto !important;
-    transition-duration: .01ms !important;
+    width: 70px;
+    right: 4px;
   }
 
+  .footer-note {
+    width: calc(100% - 78px);
+    font-size: 1rem;
+  }
+
+  .minnie-image {
+    width: 100%;
+  }
+
+  .message {
+    font-size: .66rem;
+  }
+
+  .detail {
+    font-size: .62rem;
+  }
+
+  .intro-line {
+    font-size: .85rem;
+  }
+
+  .name {
+    font-size: 2rem;
+  }
+
+  .closing {
+    font-size: .7rem;
+  }
+
 }
+
