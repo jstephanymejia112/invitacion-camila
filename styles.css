@@ -263,18 +263,17 @@ button {
 .balloon::after {
   content: "";
   position: absolute;
-  top: 95%;
+  top: calc(100% - 2px);
   left: 50%;
-  width: 12px;
-  height: 58px;
+  width: 16px;
+  height: 65px;
 
-  background: transparent;
-  border-left: 1.5px solid #d9b45e;
-  border-radius: 50%;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 65'%3E%3Cpath d='M8 0 C-3 12 19 22 8 33 C-3 44 19 54 8 65' fill='none' stroke='%23d9b45e' stroke-width='1.5'/%3E%3C/svg%3E");
 
-  transform: translateX(-50%) rotate(8deg);
-  opacity: .85;
-  filter: drop-shadow(0 0 1px rgba(255, 230, 170, .5));
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  transform: translateX(-50%);
+  opacity: .9;
 }
 
 .balloon-one {
