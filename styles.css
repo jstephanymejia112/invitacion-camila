@@ -973,6 +973,10 @@ button {
 }
 
 
+
+
+
+
 /* =========================================
    ADAPTACIÓN PARA TABLET Y TELÉFONOS
 ========================================= */
@@ -993,7 +997,8 @@ button {
   .eyebrow {
     font-size: clamp(.45rem, 1.7vw, .62rem);
     letter-spacing: .10em;
-  }
+    margin-bottom: 24px;
+}
 
   .welcome h1 {
     font-size: clamp(1.05rem, 4.2vw, 1.8rem);
