@@ -1227,7 +1227,7 @@ button {
   /* CAMI1: FOTO IZQUIERDA MÁS GRANDE */
 
   .curtain-photo-left {
-    left: -20px;
+    left: 0;
     width: clamp(125px, 35vw, 190px);
     transform: translateY(-50%);
   }
