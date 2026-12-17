@@ -976,7 +976,6 @@ button {
 
 
 
-
 /* =========================================
    ADAPTACIÓN PARA TABLET Y TELÉFONOS
 ========================================= */
@@ -998,7 +997,7 @@ button {
     font-size: clamp(.45rem, 1.7vw, .62rem);
     letter-spacing: .10em;
     margin-bottom: 24px;
-}
+  }
 
   .welcome h1 {
     font-size: clamp(1.05rem, 4.2vw, 1.8rem);
@@ -1050,11 +1049,15 @@ button {
     z-index: 4;
   }
 
+  /* CAMI1: FOTO IZQUIERDA MÁS GRANDE */
+
   .curtain-photo-left {
     left: 0;
-    width: clamp(90px, 27vw, 175px);
+    width: clamp(145px, 40vw, 240px);
     transform: translateY(-50%);
   }
+
+  /* FOTO DERECHA: SE CONSERVA */
 
   .curtain-photo-right {
     right: 0;
@@ -1170,10 +1173,19 @@ button {
   }
 
   .eyebrow {
-    font-size: .43rem;
+    font-size: clamp(.45rem, 1.7vw, .62rem);
+    letter-spacing: .10em;
+    margin-bottom: clamp(18px, 5vw, 28px);
   }
 
-  .curtain-photo-left,
+  /* CAMI1: TAMAÑO PARA CELULARES PEQUEÑOS */
+
+  .curtain-photo-left {
+    width: 145px;
+  }
+
+  /* FOTO DERECHA: SE CONSERVA */
+
   .curtain-photo-right {
     width: 27vw;
     max-width: 105px;
@@ -1236,6 +1248,7 @@ button {
 
 }
 
+
 /* =========================================
    CORRECCIÓN: ELIMINAR ESPACIO SOBRE
    LA INVITACIÓN DESPUÉS DE ABRIR EL TELÓN
@@ -1251,3 +1264,4 @@ body:has(.invitation.visible) .welcome {
     align-content: start !important;
     align-items: start !important;
 }
+
