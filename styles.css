@@ -1255,25 +1255,19 @@ button {
     z-index: 4;
 }
 
-/* CAMI1: IZQUIERDA MÁS GRANDE */
-
 .curtain-photo-left {
-    left: -35px;
+    left: -15px;
     width: clamp(155px, 43vw, 225px);
     transform: translateY(-50%);
 }
 
-/* TELON2: DERECHA MÁS GRANDE */
-
 .curtain-photo-right {
-    right: -25px;
+    right: -10px;
     width: clamp(115px, 34vw, 180px);
     transform: translateY(-50%);
 }
 
-
    
-
   /* =========================================
      INVITACIÓN ABIERTA EN CELULARES
      TARJETA ARRIBA + FOTO DEBAJO
@@ -1400,15 +1394,13 @@ button {
 }
 */
 
-/* FOTOGRAFÍAS EN CELULARES PEQUEÑOS */
-
 .curtain-photo-left {
-    left: -25px;
+    left: -12px;
     width: 155px;
 }
 
 .curtain-photo-right {
-    right: -18px;
+    right: -8px;
     width: 115px;
 }
 
