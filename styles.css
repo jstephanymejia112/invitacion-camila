@@ -1176,13 +1176,19 @@ button {
 
   .welcome h1 {
     font-size: clamp(1.05rem, 4.2vw, 1.8rem);
-    line-height: 1.05;
+    line-height: 1.12;
     margin: 10px 0 7px;
-  }
+}
 
-  .welcome h1 em {
+.welcome h1 em {
     font-size: 1.1em;
-  }
+    display: block;
+}
+
+.welcome-highlight {
+    display: block;
+    white-space: nowrap;
+}
 
   .welcome-sub {
     font-size: clamp(.62rem, 2vw, .8rem);
