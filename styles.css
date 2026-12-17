@@ -1227,10 +1227,10 @@ button {
   /* CAMI1: FOTO IZQUIERDA MÁS GRANDE */
 
   .curtain-photo-left {
-    left: 30;
-    width: clamp(125px, 35vw, 190px);
+    left: 0;
+    width: clamp(140px, 38vw, 205px);
     transform: translateY(-50%);
-  }
+}
 
   /* TELON2: FOTO DERECHA MÁS PEQUEÑA */
 
