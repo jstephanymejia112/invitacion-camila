@@ -361,8 +361,9 @@ button {
 }*/
 
 
+
 /* =========================================
-   GLOBOS DORADOS FLOTANTES EN LA PARTE SUPERIOR
+   GLOBOS DORADOS ELEGANTES Y FLOTANTES
 ========================================= */
 
 .welcome-balloons {
@@ -378,7 +379,7 @@ button {
   opacity: 0;
 }
 
-/* GLOBO */
+/* CUERPO DEL GLOBO */
 
 .balloon {
   position: absolute;
@@ -390,20 +391,28 @@ button {
 
   background:
     radial-gradient(
-      ellipse at 30% 25%,
-      #fff9d6 0%,
-      #ffe9a1 9%,
-      #f5cf65 28%,
-      #d69b25 65%,
-      #9e6914 100%
+      ellipse at 28% 22%,
+      #ffffff 0%,
+      #fff9df 5%,
+      rgba(255,255,255,.65) 10%,
+      transparent 23%
+    ),
+    linear-gradient(
+      105deg,
+      #9e6914 0%,
+      #e6b94f 18%,
+      #fff0b0 34%,
+      #d69b25 53%,
+      #f8d978 72%,
+      #a66e16 100%
     );
 
   box-shadow:
-    inset -7px -5px 12px rgba(115, 69, 8, .25),
-    inset 5px 4px 10px rgba(255,255,255,.65),
-    0 0 15px rgba(255,215,120,.25);
+    inset 5px 2px 9px rgba(255,255,255,.65),
+    inset -8px -7px 12px rgba(105,65,10,.30),
+    0 4px 15px rgba(190,140,40,.25);
 
-  animation: balloon-float 4s ease-in-out infinite;
+  animation: balloon-float 4.5s ease-in-out infinite;
 }
 
 /* BRILLO DEL GLOBO */
@@ -412,33 +421,39 @@ button {
   content: "";
   position: absolute;
   width: 9px;
-  height: 23px;
+  height: 25px;
   top: 10px;
-  left: 10px;
+  left: 9px;
   border-radius: 50%;
-  background: rgba(255,255,255,.65);
-  transform: rotate(25deg);
+
+  background: linear-gradient(
+    180deg,
+    rgba(255,255,255,.95),
+    rgba(255,255,255,.05)
+  );
+
+  transform: rotate(23deg);
   filter: blur(1px);
 }
 
-/* COLITA ONDULADA */
+/* COLITA ONDULADA / COLOCHITO */
 
 .balloon::after {
   content: "";
   position: absolute;
   top: calc(100% - 2px);
   left: 50%;
-  width: 14px;
-  height: 48px;
+  width: 18px;
+  height: 62px;
 
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 48'%3E%3Cpath d='M7 0 C-2 9 16 16 7 24 C-2 32 16 39 7 48' fill='none' stroke='%23d9b45e' stroke-width='1.5'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 62'%3E%3Cpath d='M9 0 C-5 9 23 17 9 27 C-5 37 23 45 9 62' fill='none' stroke='%23bd8c35' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E");
 
   background-size: 100% 100%;
   background-repeat: no-repeat;
   transform: translateX(-50%);
 }
 
-/* POSICIONES Y TAMAÑOS */
+/* POSICIONES Y TAMAÑOS DE LOS GLOBOS */
 
 .balloon-one {
   left: 7%;
@@ -513,19 +528,19 @@ button {
 
 @keyframes balloon-float {
   0%, 100% {
-    transform: translate(0, 0) rotate(-4deg);
+    transform: translate(0, 0) rotate(-3deg);
   }
 
   25% {
-    transform: translate(7px, -9px) rotate(3deg);
+    transform: translate(5px, -7px) rotate(2deg);
   }
 
   50% {
-    transform: translate(-3px, -14px) rotate(-3deg);
+    transform: translate(-3px, -12px) rotate(-2deg);
   }
 
   75% {
-    transform: translate(-7px, -5px) rotate(4deg);
+    transform: translate(-6px, -5px) rotate(3deg);
   }
 }
 
