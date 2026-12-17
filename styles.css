@@ -554,7 +554,7 @@ button {
 .eyebrow {
   text-transform: uppercase;
   letter-spacing: .25em;
-  font-size: .68rem;
+  font-size: .9rem;
   color: var(--gold);
 }
 
@@ -1169,10 +1169,10 @@ button {
   }
 
   .eyebrow {
-    font-size: clamp(.45rem, 1.7vw, .62rem);
-    letter-spacing: .10em;
-    margin-bottom: 24px;
-  }
+  font-size: clamp(.75rem, 3vw, .95rem);
+  letter-spacing: .12em;
+  margin-bottom: 24px;
+}
 
   .welcome h1 {
     font-size: clamp(1.05rem, 4.2vw, 1.8rem);
@@ -1350,10 +1350,10 @@ button {
   }
 
   .eyebrow {
-    font-size: clamp(.45rem, 1.7vw, .62rem);
-    letter-spacing: .10em;
-    margin-bottom: clamp(18px, 5vw, 28px);
-  }
+  font-size: clamp(.75rem, 3vw, .95rem);
+  letter-spacing: .12em;
+  margin-bottom: clamp(18px, 5vw, 28px);
+}
 
 .curtain-photo-left {
     left: -12px;
