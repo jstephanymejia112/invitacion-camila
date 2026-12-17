@@ -1223,31 +1223,6 @@ button {
     font-size: .55rem;
   }
 
-  /* FOTOGRAFÍAS LATERALES DE BIENVENIDA 
-
-  .curtain-photo {
-    top: 50%;
-    z-index: 4;
-  }
-
-  /* CAMI1: FOTO IZQUIERDA MÁS GRANDE 
-
-  .curtain-photo-left {
-    left: 0;
-    width: clamp(140px, 38vw, 205px);
-    transform: translateY(-50%);
-}
-
-  /* TELON2: FOTO DERECHA MÁS PEQUEÑA 
-
-  .curtain-photo-right {
-    right: 0;
-    width: clamp(85px, 25vw, 150px);
-    transform: translateY(-50%);
-}
-*/
-
-
 /* FOTOGRAFÍAS LATERALES DE BIENVENIDA */
 
 .curtain-photo {
@@ -1379,20 +1354,6 @@ button {
     letter-spacing: .10em;
     margin-bottom: clamp(18px, 5vw, 28px);
   }
-
-  /* CAMI1: TAMAÑO PARA CELULARES PEQUEÑOS 
-
-  .curtain-photo-left {
-    width: 145px;
-  }
-
-  /* TELON2: MÁS PEQUEÑA EN CELULARES PEQUEÑOS 
-
-  .curtain-photo-right {
-    width: 25vw;
-    max-width: 100px;
-}
-*/
 
 .curtain-photo-left {
     left: -12px;
