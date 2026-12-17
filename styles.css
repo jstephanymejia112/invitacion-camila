@@ -1236,9 +1236,9 @@ button {
 
   .curtain-photo-right {
     right: 0;
-    width: clamp(70px, 21vw, 135px);
+    width: clamp(85px, 25vw, 150px);
     transform: translateY(-50%);
-  }
+}
 
 
   /* =========================================
@@ -1362,9 +1362,9 @@ button {
   /* TELON2: MÁS PEQUEÑA EN CELULARES PEQUEÑOS */
 
   .curtain-photo-right {
-    width: 21vw;
-    max-width: 85px;
-  }
+    width: 25vw;
+    max-width: 100px;
+}
 
   .envelope {
     width: 70px;
