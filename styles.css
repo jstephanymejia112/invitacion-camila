@@ -1053,9 +1053,10 @@ button {
 
   .curtain-photo-left {
     left: 0;
-    width: clamp(145px, 40vw, 240px);
+    width: clamp(110px, 32vw, 175px);
     transform: translateY(-50%);
-  }
+    transform-origin: left center;
+}
 
   /* FOTO DERECHA: SE CONSERVA */
 
