@@ -1230,3 +1230,19 @@ button {
   }
 
 }
+
+/* =========================================
+   CORRECCIÓN: ELIMINAR ESPACIO SOBRE
+   LA INVITACIÓN DESPUÉS DE ABRIR EL TELÓN
+========================================= */
+
+body:has(.invitation.visible) .welcome {
+    display: none !important;
+}
+
+.invitation.visible {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+    align-content: start !important;
+    align-items: start !important;
+}
