@@ -1052,10 +1052,10 @@ button {
   /* CAMI1: FOTO IZQUIERDA MÁS GRANDE */
 
   .curtain-photo-left {
-    left: 0;
-    width: clamp(110px, 32vw, 175px);
-    transform: translateY(-50%);
-    transform-origin: left center;
+    left: -15px;                  /* Mueve hacia la izquierda */
+    width: clamp(110px, 32vw, 175px); /* Controla el tamaño */
+    transform: translateY(-50%);  /* Centra verticalmente */
+}
 }
 
   /* FOTO DERECHA: SE CONSERVA */
